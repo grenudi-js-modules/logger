@@ -22,7 +22,7 @@
     "name": "grenudi",
     "email": "idunerg@gmail.com"
   },
-  "license": "MIT",
+  "license": "0BSD",
   "repository": {
     "type": "git",
     "url": "https://github.com/grenudi-js-modules/logger"
